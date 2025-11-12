@@ -1,0 +1,13 @@
+{
+  "name": "@agent/echo",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cross-fetch": "^4.0.0",
+    "dotenv": "^16.4.5"
+  }
+}

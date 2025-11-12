@@ -1,0 +1,17 @@
+{
+  "name": "agent-8004-x402",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "services/*",
+    "agents/*",
+    "clients/*"
+  ],
+  "devDependencies": {
+    "turbo": "2.1.3"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev"
+  }
+}
